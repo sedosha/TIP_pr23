@@ -80,6 +80,14 @@ curl http://localhost:8082/health
 ```
 <img width="900" height="78" alt="image" src="https://github.com/user-attachments/assets/3d61b7eb-2fc1-46bd-bb3b-a6dbff1cb28a" />
 
+## Изменение переменной окружения
+```
+docker run --rm -p 8083:8083 -e TASKS_PORT=8083 techip-tasks:0.1
+```
+
+<img width="938" height="86" alt="image" src="https://github.com/user-attachments/assets/1e38f012-7599-4132-a57c-234c11179e08" />
+
+<img width="639" height="50" alt="image" src="https://github.com/user-attachments/assets/f8ed6483-03bd-4073-a6b7-091a43f31d5d" />
 
 ## Docker Compose
 
